@@ -1,1 +1,47 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FALCON AI</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#080d19;color:white;font-family:Arial;text-align:center}
+header{padding:22px;background:#111c30;color:#69a5ff;font-size:24px;font-weight:bold}
+main{padding:55px 18px;max-width:700px;margin:auto}
+h1{font-size:38px}
+p{color:#aabbd3}
+textarea{width:100%;height:130px;padding:15px;background:#111c30;color:white;border:1px solid #42618b;border-radius:14px;font-size:16px}
+button{padding:14px 25px;margin-top:15px;border:0;border-radius:10px;background:#3478ed;color:white;font-weight:bold;font-size:16px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:30px}
+.card{padding:22px;background:#111c30;border:1px solid #263b5c;border-radius:14px}
+</style>
+</head>
+<body>
+<header>🦅 FALCON AI</header>
+<main>
+<h1>Build Anything With AI</h1>
+<p>Your Personal AI App & Website Builder</p>
+<div style="margin-top:35px">
+<textarea id="idea" placeholder="Describe what you want to build..."></textarea>
+<br>
+<button onclick="build()">Start Building →</button>
+<p id="result">Welcome to FALCON AI!</p>
+</div>
+<div class="cards">
+<div class="card">💬 AI Assistant</div>
+<div class="card">📱 App Builder</div>
+<div class="card">🌐 Website Builder</div>
+<div class="card">💻 Code Generator</div>
+</div>
+</main>
+<script>
+function build(){
+let idea=document.getElementById('idea').value.trim();
+document.getElementById('result').textContent=idea ? 'Your idea is ready for AI processing: '+idea : 'Please enter your idea first.';
+}
+</script>
+</body>
+  </html>
+
